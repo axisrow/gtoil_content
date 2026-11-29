@@ -2691,34 +2691,6 @@
     "path": "docs/blog/posts/2026-11-28-nizkotemperaturnye-svoistva-masla.md"
   },
   {
-    "slug": "ukraina-gsm-nato-standarty",
-    "title": "Украина переводит около сотни стандартов топлива и смазок на нормы НАТО и ЕС",
-    "date": "2026-11-29",
-    "rubric": "news",
-    "tags": [
-      "стандарты",
-      "регуляторика",
-      "ГСМ",
-      "военные смазки"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-11-29/01-ukraina-gsm-nato-standarty.md"
-  },
-  {
-    "slug": "turbo-maslo-ugar-koks",
-    "title": "Масло в турбомоторе: почему турбина ест масло и старит его быстрее",
-    "date": "2026-11-29",
-    "rubric": "deep",
-    "tags": [
-      "турбина",
-      "наддув",
-      "угар масла",
-      "коксование"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-11-29/02-turbo-maslo-ugar-koks.md"
-  },
-  {
     "slug": "jaso-mokroe-sceplenie-moto",
     "title": "Почему мотоциклу нельзя автомобильное масло: мокрое сцепление и класс JASO",
     "date": "2026-11-29",
@@ -2729,8 +2701,8 @@
       "мокрое сцепление",
       "4T"
     ],
-    "status": "draft",
-    "path": "drafts/2026-11-29/03-jaso-mokroe-sceplenie-moto.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-29-jaso-mokroe-sceplenie-moto.md"
   },
   {
     "slug": "poddelnoe-maslo-proverki",
@@ -2743,8 +2715,8 @@
       "покупка",
       "проверка"
     ],
-    "status": "draft",
-    "path": "drafts/2026-11-29/04-poddelnoe-maslo-proverki.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-29-poddelnoe-maslo-proverki.md"
   },
   {
     "slug": "sintetika-techet-salniki-mif",
@@ -2757,7 +2729,35 @@
       "течь масла",
       "старые моторы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-11-29/05-sintetika-techet-salniki-mif.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-29-sintetika-techet-salniki-mif.md"
+  },
+  {
+    "slug": "turbo-maslo-ugar-koks",
+    "title": "Масло в турбомоторе: почему турбина ест масло и старит его быстрее",
+    "date": "2026-11-29",
+    "rubric": "deep",
+    "tags": [
+      "турбина",
+      "наддув",
+      "угар масла",
+      "коксование"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-29-turbo-maslo-ugar-koks.md"
+  },
+  {
+    "slug": "ukraina-gsm-nato-standarty",
+    "title": "Украина переводит около сотни стандартов топлива и смазок на нормы НАТО и ЕС",
+    "date": "2026-11-29",
+    "rubric": "news",
+    "tags": [
+      "стандарты",
+      "регуляторика",
+      "ГСМ",
+      "военные смазки"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-29-ukraina-gsm-nato-standarty.md"
   }
 ]
