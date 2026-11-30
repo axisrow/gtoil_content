@@ -2761,20 +2761,6 @@
     "path": "docs/blog/posts/2026-11-29-ukraina-gsm-nato-standarty.md"
   },
   {
-    "slug": "nigeriya-regulyator-smazki",
-    "title": "Регулятор Нигерии ужесточает требования к производителям моторных масел",
-    "date": "2026-11-30",
-    "rubric": "news",
-    "tags": [
-      "регулирование",
-      "качество масел",
-      "подделки",
-      "Африка"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-11-30/01-nigeriya-regulyator-smazki.md"
-  },
-  {
     "slug": "azerbaydzhan-tehreglament-masla",
     "title": "Азербайджан готовит новый техрегламент на масла и смазочные материалы",
     "date": "2026-11-30",
@@ -2785,36 +2771,8 @@
       "техрегламент",
       "Азербайджан"
     ],
-    "status": "draft",
-    "path": "drafts/2026-11-30/02-azerbaydzhan-tehreglament-masla.md"
-  },
-  {
-    "slug": "zddp-protivoiznosnaya-prisadka",
-    "title": "ZDDP: противоизносная присадка, на которой держится вся защита мотора",
-    "date": "2026-11-30",
-    "rubric": "deep",
-    "tags": [
-      "присадки",
-      "ZDDP",
-      "износ",
-      "матчасть"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-11-30/03-zddp-protivoiznosnaya-prisadka.md"
-  },
-  {
-    "slug": "srok-godnosti-motornogo-masla",
-    "title": "Срок годности моторного масла: сколько хранится открытая канистра",
-    "date": "2026-11-30",
-    "rubric": "expert",
-    "tags": [
-      "хранение масла",
-      "срок годности",
-      "канистра",
-      "советы"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-11-30/04-srok-godnosti-motornogo-masla.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-30-azerbaydzhan-tehreglament-masla.md"
   },
   {
     "slug": "doliv-osvezhaet-mif",
@@ -2827,7 +2785,49 @@
       "замена масла",
       "присадки"
     ],
-    "status": "draft",
-    "path": "drafts/2026-11-30/05-doliv-osvezhaet-mif.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-30-doliv-osvezhaet-mif.md"
+  },
+  {
+    "slug": "nigeriya-regulyator-smazki",
+    "title": "Регулятор Нигерии ужесточает требования к производителям моторных масел",
+    "date": "2026-11-30",
+    "rubric": "news",
+    "tags": [
+      "регулирование",
+      "качество масел",
+      "подделки",
+      "Африка"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-30-nigeriya-regulyator-smazki.md"
+  },
+  {
+    "slug": "srok-godnosti-motornogo-masla",
+    "title": "Срок годности моторного масла: сколько хранится открытая канистра",
+    "date": "2026-11-30",
+    "rubric": "expert",
+    "tags": [
+      "хранение масла",
+      "срок годности",
+      "канистра",
+      "советы"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-30-srok-godnosti-motornogo-masla.md"
+  },
+  {
+    "slug": "zddp-protivoiznosnaya-prisadka",
+    "title": "ZDDP: противоизносная присадка, на которой держится вся защита мотора",
+    "date": "2026-11-30",
+    "rubric": "deep",
+    "tags": [
+      "присадки",
+      "ZDDP",
+      "износ",
+      "матчасть"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-11-30-zddp-protivoiznosnaya-prisadka.md"
   }
 ]

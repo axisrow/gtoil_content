@@ -15,7 +15,8 @@ summary: 'Нигерийский регулятор NMDPRA провёл встр
 sources:
 - https://nannews.ng/nmdpra-tasks-lubricant-producers-on-compliance-warns-against-substandard-products/
 - https://dailypost.ng/2026/11/26/nmdpra-demands-strict-compliance-proper-documentation-in-lubricant-oil-blending-industry/
-status: draft
+status: approved
+slug: nigeriya-regulyator-smazki
 ---
 Нигерийское агентство по регулированию среднего и нижнего сегментов нефтяной отрасли (NMDPRA) провело встречу с производителями смазочных материалов и операторами заводов по смешиванию в штате Огун — одном из главных промышленных центров страны. Тема: соблюдение стандартов качества и борьба с некондиционными продуктами. Подробности приводит News Agency of Nigeria.
 
