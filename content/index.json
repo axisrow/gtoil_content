@@ -2841,8 +2841,8 @@
       "статистика",
       "интервалы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-02/01-autostat-zamena-masla-opros.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-02-autostat-zamena-masla-opros.md"
   },
   {
     "slug": "aziya-bazovye-masla-dekabr",
@@ -2855,8 +2855,8 @@
       "цены",
       "экспорт"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-02/02-aziya-bazovye-masla-dekabr.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-02-aziya-bazovye-masla-dekabr.md"
   },
   {
     "slug": "malozolnye-masla-saps",
@@ -2869,8 +2869,8 @@
       "сажевый фильтр",
       "ACEA"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-02/03-malozolnye-masla-saps.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-02-malozolnye-masla-saps.md"
   },
   {
     "slug": "motochasy-interval-zameny",
@@ -2883,8 +2883,8 @@
       "городской режим",
       "советы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-02/04-motochasy-interval-zameny.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-02-motochasy-interval-zameny.md"
   },
   {
     "slug": "revitalizanty-mif",
@@ -2897,7 +2897,7 @@
       "износ мотора",
       "присадки"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-02/05-revitalizanty-mif.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-02-revitalizanty-mif.md"
   }
 ]
