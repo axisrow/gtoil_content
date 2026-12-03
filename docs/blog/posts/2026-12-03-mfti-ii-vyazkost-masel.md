@@ -1,5 +1,5 @@
 ---
-title: 'МФТИ научил ИИ предсказывать вязкость масел, не раскрывая рецептуры'
+title: МФТИ научил ИИ предсказывать вязкость масел, не раскрывая рецептуры
 date: 2026-12-03
 rubric: news
 categories:
@@ -15,7 +15,8 @@ summary: 'Учёные МФТИ и ИТМО обучили модель маши
 sources:
 - https://mipt.ru/news/uchyenye-mfti-nauchili-ii-model-predskazyvat-vyazkost-masel-bez-raskrytiya-tochnogo-sostava
 - https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii_model
-status: draft
+status: approved
+slug: mfti-ii-vyazkost-masel
 ---
 Учёные Центра вычислительной физики МФТИ вместе с коллегами из ИТМО обучили модель машинного обучения предсказывать вязкость сложных смазочных композиций при низких температурах — и делать это по данным, в которых рецепт специально спрятан. Работа опубликована в журнале Chemical Engineering Science; детали приводит CNews со ссылкой на университет.
 

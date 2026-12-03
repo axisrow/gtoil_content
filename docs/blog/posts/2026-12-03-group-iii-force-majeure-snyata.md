@@ -1,5 +1,6 @@
 ---
-title: 'Поставки базовых масел Group III восстановились после четырёх месяцев force majeure'
+title: Поставки базовых масел Group III восстановились после четырёх месяцев force
+  majeure
 date: 2026-12-03
 rubric: news
 categories:
@@ -15,7 +16,8 @@ summary: 'Американский дистрибьютор Penthol снял for
 sources:
 - https://jobbersworld.com/2026/12/01/penthol-lifts-force-majeure-on-adnoc-group-iii-base-oils
 - https://jobbersworld.com/2026/07/16/penthol-declares-force-majeure-on-adnoc-base-oil-supply
-status: draft
+status: approved
+slug: group-iii-force-majeure-snyata
 ---
 Penthol — американский дистрибьютор базовых масел из ОАЭ — с 1 декабря сняла force majeure с поставок масел Group III и III+ контрактного качества. Об этом сообщает отраслевой портал JobbersWorld. Формально это новость о возобновлении контрактных поставок на рынок США, фактически — сигнал всему рынку синтетических масел: одна из крупных узкоспециализированных линий поставок снова работает штатно.
 

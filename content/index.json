@@ -2901,32 +2901,18 @@
     "path": "docs/blog/posts/2026-12-02-revitalizanty-mif.md"
   },
   {
-    "slug": "mfti-ii-vyazkost-masel",
-    "title": "МФТИ научил ИИ предсказывать вязкость масел, не раскрывая рецептуры",
+    "slug": "bolshe-dopuskov-luchshe-mif",
+    "title": "Чем больше допусков на канистре, тем лучше масло: почему это не так",
     "date": "2026-12-03",
-    "rubric": "news",
+    "rubric": "myth",
     "tags": [
-      "МФТИ",
-      "искусственный интеллект",
-      "вязкость",
-      "наука"
+      "мифы",
+      "допуски",
+      "одобрения",
+      "этикетка"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-03/01-mfti-ii-vyazkost-masel.md"
-  },
-  {
-    "slug": "group-iii-force-majeure-snyata",
-    "title": "Поставки базовых масел Group III восстановились после четырёх месяцев force majeure",
-    "date": "2026-12-03",
-    "rubric": "news",
-    "tags": [
-      "базовые масла",
-      "Group III",
-      "поставки",
-      "цены"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-03/02-group-iii-force-majeure-snyata.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-03-bolshe-dopuskov-luchshe-mif.md"
   },
   {
     "slug": "emulsiya-pod-kryshkoy-zimoy",
@@ -2939,8 +2925,36 @@
       "зима",
       "диагностика"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-03/03-emulsiya-pod-kryshkoy-zimoy.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-03-emulsiya-pod-kryshkoy-zimoy.md"
+  },
+  {
+    "slug": "group-iii-force-majeure-snyata",
+    "title": "Поставки базовых масел Group III восстановились после четырёх месяцев force majeure",
+    "date": "2026-12-03",
+    "rubric": "news",
+    "tags": [
+      "базовые масла",
+      "Group III",
+      "поставки",
+      "цены"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-03-group-iii-force-majeure-snyata.md"
+  },
+  {
+    "slug": "mfti-ii-vyazkost-masel",
+    "title": "МФТИ научил ИИ предсказывать вязкость масел, не раскрывая рецептуры",
+    "date": "2026-12-03",
+    "rubric": "news",
+    "tags": [
+      "МФТИ",
+      "искусственный интеллект",
+      "вязкость",
+      "наука"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-03-mfti-ii-vyazkost-masel.md"
   },
   {
     "slug": "proverka-urovnya-masla",
@@ -2953,21 +2967,7 @@
       "замеры",
       "советы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-03/04-proverka-urovnya-masla.md"
-  },
-  {
-    "slug": "bolshe-dopuskov-luchshe-mif",
-    "title": "Чем больше допусков на канистре, тем лучше масло: почему это не так",
-    "date": "2026-12-03",
-    "rubric": "myth",
-    "tags": [
-      "мифы",
-      "допуски",
-      "одобрения",
-      "этикетка"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-03/05-bolshe-dopuskov-luchshe-mif.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-03-proverka-urovnya-masla.md"
   }
 ]
