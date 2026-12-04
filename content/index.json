@@ -2981,50 +2981,8 @@
       "США",
       "синтетика"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-04/01-baytown-group-iii-rasshirenie.md"
-  },
-  {
-    "slug": "phev-zimoy-benzinovy-motor",
-    "title": "Подключаемый гибрид зимой: что происходит с маслом, когда бензиновый мотор молчит",
-    "date": "2026-12-04",
-    "rubric": "news",
-    "tags": [
-      "гибриды",
-      "PHEV",
-      "зимняя эксплуатация",
-      "замена масла"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-04/02-phev-zimoy-benzinovy-motor.md"
-  },
-  {
-    "slug": "siniy-dym-ugar-masla",
-    "title": "Синий дым из выхлопа: как мотор сообщает об угаре масла",
-    "date": "2026-12-04",
-    "rubric": "deep",
-    "tags": [
-      "угар масла",
-      "дым из выхлопа",
-      "диагностика",
-      "маслосъёмные кольца"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-04/03-siniy-dym-ugar-masla.md"
-  },
-  {
-    "slug": "kuda-devat-otrabotannoe-maslo",
-    "title": "Куда девать отработанное масло: приём, регенерация и почему нельзя в канаву",
-    "date": "2026-12-04",
-    "rubric": "expert",
-    "tags": [
-      "отработанное масло",
-      "утилизация",
-      "регенерация",
-      "советы"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-04/04-kuda-devat-otrabotannoe-maslo.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-04-baytown-group-iii-rasshirenie.md"
   },
   {
     "slug": "interval-30-tysyach-mif",
@@ -3037,7 +2995,49 @@
       "LongLife",
       "Европа"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-04/05-interval-30-tysyach-mif.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-04-interval-30-tysyach-mif.md"
+  },
+  {
+    "slug": "kuda-devat-otrabotannoe-maslo",
+    "title": "Куда девать отработанное масло: приём, регенерация и почему нельзя в канаву",
+    "date": "2026-12-04",
+    "rubric": "expert",
+    "tags": [
+      "отработанное масло",
+      "утилизация",
+      "регенерация",
+      "советы"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-04-kuda-devat-otrabotannoe-maslo.md"
+  },
+  {
+    "slug": "phev-zimoy-benzinovy-motor",
+    "title": "Подключаемый гибрид зимой: что происходит с маслом, когда бензиновый мотор молчит",
+    "date": "2026-12-04",
+    "rubric": "news",
+    "tags": [
+      "гибриды",
+      "PHEV",
+      "зимняя эксплуатация",
+      "замена масла"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-04-phev-zimoy-benzinovy-motor.md"
+  },
+  {
+    "slug": "siniy-dym-ugar-masla",
+    "title": "Синий дым из выхлопа: как мотор сообщает об угаре масла",
+    "date": "2026-12-04",
+    "rubric": "deep",
+    "tags": [
+      "угар масла",
+      "дым из выхлопа",
+      "диагностика",
+      "маслосъёмные кольца"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-04-siniy-dym-ugar-masla.md"
   }
 ]
