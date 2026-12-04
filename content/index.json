@@ -2969,5 +2969,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-03-proverka-urovnya-masla.md"
+  },
+  {
+    "slug": "baytown-group-iii-rasshirenie",
+    "title": "Крупнейший НПЗ США наращивает выпуск базовых масел Group III",
+    "date": "2026-12-04",
+    "rubric": "news",
+    "tags": [
+      "базовые масла",
+      "Group III",
+      "США",
+      "синтетика"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-04/01-baytown-group-iii-rasshirenie.md"
+  },
+  {
+    "slug": "phev-zimoy-benzinovy-motor",
+    "title": "Подключаемый гибрид зимой: что происходит с маслом, когда бензиновый мотор молчит",
+    "date": "2026-12-04",
+    "rubric": "news",
+    "tags": [
+      "гибриды",
+      "PHEV",
+      "зимняя эксплуатация",
+      "замена масла"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-04/02-phev-zimoy-benzinovy-motor.md"
+  },
+  {
+    "slug": "siniy-dym-ugar-masla",
+    "title": "Синий дым из выхлопа: как мотор сообщает об угаре масла",
+    "date": "2026-12-04",
+    "rubric": "deep",
+    "tags": [
+      "угар масла",
+      "дым из выхлопа",
+      "диагностика",
+      "маслосъёмные кольца"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-04/03-siniy-dym-ugar-masla.md"
+  },
+  {
+    "slug": "kuda-devat-otrabotannoe-maslo",
+    "title": "Куда девать отработанное масло: приём, регенерация и почему нельзя в канаву",
+    "date": "2026-12-04",
+    "rubric": "expert",
+    "tags": [
+      "отработанное масло",
+      "утилизация",
+      "регенерация",
+      "советы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-04/04-kuda-devat-otrabotannoe-maslo.md"
+  },
+  {
+    "slug": "interval-30-tysyach-mif",
+    "title": "Интервалы 30 тысяч километров, как в Европе: почему это не про нас",
+    "date": "2026-12-04",
+    "rubric": "myth",
+    "tags": [
+      "мифы",
+      "интервал замены",
+      "LongLife",
+      "Европа"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-04/05-interval-30-tysyach-mif.md"
   }
 ]
