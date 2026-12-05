@@ -3051,8 +3051,8 @@
       "базовые масла",
       "рециклинг"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-05/01-blue-tide-rerefinery-35.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-05-blue-tide-rerefinery-35.md"
   },
   {
     "slug": "datchiki-kachestva-masla",
@@ -3065,8 +3065,8 @@
       "интервал замены",
       "матчасть"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-05/02-datchiki-kachestva-masla.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-05-datchiki-kachestva-masla.md"
   },
   {
     "slug": "maslyanoe-golodanie",
@@ -3079,22 +3079,8 @@
       "лампочка",
       "матчасть"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-05/03-maslyanoe-golodanie.md"
-  },
-  {
-    "slug": "zalivaet-svechi-zimoy",
-    "title": "Почему заливает свечи зимой и при чём тут масло",
-    "date": "2026-12-05",
-    "rubric": "expert",
-    "tags": [
-      "холодный пуск",
-      "свечи",
-      "зимняя эксплуатация",
-      "советы"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-05/04-zalivaet-svechi-zimoy.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-05-maslyanoe-golodanie.md"
   },
   {
     "slug": "universalnaya-smazka-mif",
@@ -3107,7 +3093,21 @@
       "бытовое применение",
       "Litol"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-05/05-universalnaya-smazka-mif.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-05-universalnaya-smazka-mif.md"
+  },
+  {
+    "slug": "zalivaet-svechi-zimoy",
+    "title": "Почему заливает свечи зимой и при чём тут масло",
+    "date": "2026-12-05",
+    "rubric": "expert",
+    "tags": [
+      "холодный пуск",
+      "свечи",
+      "зимняя эксплуатация",
+      "советы"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-05-zalivaet-svechi-zimoy.md"
   }
 ]
