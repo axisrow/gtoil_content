@@ -3039,5 +3039,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-04-siniy-dym-ugar-masla.md"
+  },
+  {
+    "slug": "blue-tide-rerefinery-35",
+    "title": "Регенерация отработанного масла: завод в США расширяет переработку на 35 процентов",
+    "date": "2026-12-05",
+    "rubric": "news",
+    "tags": [
+      "регенерация",
+      "отработанное масло",
+      "базовые масла",
+      "рециклинг"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-05/01-blue-tide-rerefinery-35.md"
+  },
+  {
+    "slug": "datchiki-kachestva-masla",
+    "title": "Датчики качества масла: как машина сама считает ресурс смазки",
+    "date": "2026-12-05",
+    "rubric": "deep",
+    "tags": [
+      "системы ресурса масла",
+      "датчики",
+      "интервал замены",
+      "матчасть"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-05/02-datchiki-kachestva-masla.md"
+  },
+  {
+    "slug": "maslyanoe-golodanie",
+    "title": "Масляное голодание: как мотор сообщает о нехватке масла",
+    "date": "2026-12-05",
+    "rubric": "deep",
+    "tags": [
+      "масляное голодание",
+      "давление масла",
+      "лампочка",
+      "матчасть"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-05/03-maslyanoe-golodanie.md"
+  },
+  {
+    "slug": "zalivaet-svechi-zimoy",
+    "title": "Почему заливает свечи зимой и при чём тут масло",
+    "date": "2026-12-05",
+    "rubric": "expert",
+    "tags": [
+      "холодный пуск",
+      "свечи",
+      "зимняя эксплуатация",
+      "советы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-05/04-zalivaet-svechi-zimoy.md"
+  },
+  {
+    "slug": "universalnaya-smazka-mif",
+    "title": "Моторное масло — универсальная смазка для всего: почему это не так",
+    "date": "2026-12-05",
+    "rubric": "myth",
+    "tags": [
+      "мифы",
+      "смазки",
+      "бытовое применение",
+      "Litol"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-05/05-universalnaya-smazka-mif.md"
   }
 ]
