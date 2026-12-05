@@ -25,3 +25,6 @@ feeds:
     url: https://news.google.com/rss/search?q=lubricants+industry&hl=en-US&gl=US&ceid=US:en
   - name: Google News — base oil
     url: https://news.google.com/rss/search?q=%22base+oil%22+OR+%22base+oils%22&hl=en-US&gl=US&ceid=US:en
+  - name: Google News — За рулём (бывший TG-донор zr_ru)
+    url: https://news.google.com/rss/search?q=site%3Azr.ru&hl=ru&gl=RU&ceid=RU:ru
+    filter: true
