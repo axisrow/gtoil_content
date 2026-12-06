@@ -3111,20 +3111,6 @@
     "path": "docs/blog/posts/2026-12-05-zalivaet-svechi-zimoy.md"
   },
   {
-    "slug": "moldova-otrabotka-es",
-    "title": "Молдова впервые отправила отработанные масла на переработку в Евросоюз",
-    "date": "2026-12-06",
-    "rubric": "news",
-    "tags": [
-      "отработанное масло",
-      "утилизация",
-      "Молдова",
-      "рециклинг"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-06/01-moldova-otrabotka-es.md"
-  },
-  {
     "slug": "dolgij-prostoy-maslo",
     "title": "Долгий простой: что происходит с маслом, когда машина спит месяцами",
     "date": "2026-12-06",
@@ -3135,36 +3121,8 @@
       "масло",
       "матчасть"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-06/02-dolgij-prostoy-maslo.md"
-  },
-  {
-    "slug": "tri-rezhima-treniya",
-    "title": "Три режима трения: где живёт масляная плёнка",
-    "date": "2026-12-06",
-    "rubric": "deep",
-    "tags": [
-      "трение",
-      "масляная плёнка",
-      "гидродинамическая смазка",
-      "матчасть"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-06/03-tri-rezhima-treniya.md"
-  },
-  {
-    "slug": "zamena-masla-v-servise-cheklist",
-    "title": "Замена масла в сервисе: чек-лист правильной услуги",
-    "date": "2026-12-06",
-    "rubric": "expert",
-    "tags": [
-      "замена масла",
-      "сервис",
-      "чек-лист",
-      "советы"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-06/04-zamena-masla-v-servise-cheklist.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-06-dolgij-prostoy-maslo.md"
   },
   {
     "slug": "holodny-doliv-goryachy-motor-mif",
@@ -3177,7 +3135,49 @@
       "горячий мотор",
       "советы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-06/05-holodny-doliv-goryachy-motor-mif.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-06-holodny-doliv-goryachy-motor-mif.md"
+  },
+  {
+    "slug": "moldova-otrabotka-es",
+    "title": "Молдова впервые отправила отработанные масла на переработку в Евросоюз",
+    "date": "2026-12-06",
+    "rubric": "news",
+    "tags": [
+      "отработанное масло",
+      "утилизация",
+      "Молдова",
+      "рециклинг"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-06-moldova-otrabotka-es.md"
+  },
+  {
+    "slug": "tri-rezhima-treniya",
+    "title": "Три режима трения: где живёт масляная плёнка",
+    "date": "2026-12-06",
+    "rubric": "deep",
+    "tags": [
+      "трение",
+      "масляная плёнка",
+      "гидродинамическая смазка",
+      "матчасть"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-06-tri-rezhima-treniya.md"
+  },
+  {
+    "slug": "zamena-masla-v-servise-cheklist",
+    "title": "Замена масла в сервисе: чек-лист правильной услуги",
+    "date": "2026-12-06",
+    "rubric": "expert",
+    "tags": [
+      "замена масла",
+      "сервис",
+      "чек-лист",
+      "советы"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-06-zamena-masla-v-servise-cheklist.md"
   }
 ]
