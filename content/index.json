@@ -3179,5 +3179,74 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-06-zamena-masla-v-servise-cheklist.md"
+  },
+  {
+    "slug": "stoimost-podgotovki-k-zime",
+    "title": "Подготовка машины к зиме стоит 48 тысяч рублей: 80 процентов из них — шины",
+    "date": "2026-12-07",
+    "rubric": "news",
+    "tags": [
+      "зимняя подготовка",
+      "цены",
+      "шины",
+      "моторное масло"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-07/01-stoimost-podgotovki-k-zime.md"
+  },
+  {
+    "slug": "indeks-vyazkosti",
+    "title": "Индекс вязкости: число, которое отличает хорошую базу",
+    "date": "2026-12-07",
+    "rubric": "deep",
+    "tags": [
+      "индекс вязкости",
+      "базовые масла",
+      "матчасть"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-07/02-indeks-vyazkosti.md"
+  },
+  {
+    "slug": "maslyanyi-nasos",
+    "title": "Масляный насос и редукционный клапан: сердце системы смазки",
+    "date": "2026-12-07",
+    "rubric": "deep",
+    "tags": [
+      "масляный насос",
+      "давление масла",
+      "редукционный клапан",
+      "матчасть"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-07/03-maslyanyi-nasos.md"
+  },
+  {
+    "slug": "analiz-otrabotki",
+    "title": "Анализ отработанного масла: что он может рассказать о моторе",
+    "date": "2026-12-07",
+    "rubric": "expert",
+    "tags": [
+      "анализ масла",
+      "отработка",
+      "диагностика",
+      "советы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-07/04-analiz-otrabotki.md"
+  },
+  {
+    "slug": "mineralka-proshly-vek-mif",
+    "title": "Минеральное масло — прошлый век: разбираем миф",
+    "date": "2026-12-07",
+    "rubric": "myth",
+    "tags": [
+      "мифы",
+      "минеральное масло",
+      "синтетика",
+      "выбор масла"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-07/05-mineralka-proshly-vek-mif.md"
   }
 ]
