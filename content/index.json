@@ -3250,32 +3250,18 @@
     "path": "docs/blog/posts/2026-12-07-stoimost-podgotovki-k-zime.md"
   },
   {
-    "slug": "eu-oils-fake-transit",
-    "title": "Фальшивый транзит: как моторные масла из ЕС, отправленные в Монголию, оказались на складах под Минском",
+    "slug": "cv-joint-grease",
+    "title": "Смазка ШРУСов: какая подходит и как часто обновлять",
     "date": "2026-12-08",
-    "rubric": "news",
+    "rubric": "expert",
     "tags": [
-      "базовые масла",
-      "логистика",
-      "санкции",
-      "рынок"
+      "пластичные смазки",
+      "ШРУС",
+      "пыльник",
+      "привод"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-08/01-eu-oils-fake-transit.md"
-  },
-  {
-    "slug": "gear-oil-viscosity",
-    "title": "75W-90, 80W-90, 75W-140: как читать вязкость трансмиссионных масел",
-    "date": "2026-12-08",
-    "rubric": "deep",
-    "tags": [
-      "трансмиссионное масло",
-      "SAE",
-      "редуктор",
-      "задний мост"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-08/02-gear-oil-viscosity.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-08-cv-joint-grease.md"
   },
   {
     "slug": "dry-sump",
@@ -3288,22 +3274,36 @@
       "масляный насос",
       "спорт"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-08/03-dry-sump.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-08-dry-sump.md"
   },
   {
-    "slug": "cv-joint-grease",
-    "title": "Смазка ШРУСов: какая подходит и как часто обновлять",
+    "slug": "eu-oils-fake-transit",
+    "title": "Фальшивый транзит: как моторные масла из ЕС, отправленные в Монголию, оказались на складах под Минском",
     "date": "2026-12-08",
-    "rubric": "expert",
+    "rubric": "news",
     "tags": [
-      "пластичные смазки",
-      "ШРУС",
-      "пыльник",
-      "привод"
+      "базовые масла",
+      "логистика",
+      "санкции",
+      "рынок"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-08/04-cv-joint-grease.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-08-eu-oils-fake-transit.md"
+  },
+  {
+    "slug": "gear-oil-viscosity",
+    "title": "75W-90, 80W-90, 75W-140: как читать вязкость трансмиссионных масел",
+    "date": "2026-12-08",
+    "rubric": "deep",
+    "tags": [
+      "трансмиссионное масло",
+      "SAE",
+      "редуктор",
+      "задний мост"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-08-gear-oil-viscosity.md"
   },
   {
     "slug": "turbo-cooldown",
@@ -3316,7 +3316,7 @@
       "мифы",
       "эксплуатация"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-08/05-turbo-cooldown.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-08-turbo-cooldown.md"
   }
 ]

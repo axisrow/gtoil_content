@@ -1,21 +1,24 @@
 ---
-title: "Фальшивый транзит: как моторные масла из ЕС, отправленные в Монголию, оказались на складах под Минском"
+title: 'Фальшивый транзит: как моторные масла из ЕС, отправленные в Монголию, оказались
+  на складах под Минском'
 date: 2026-12-08
 rubric: news
 categories:
-  - Новости
+- Новости
 tags:
-  - базовые масла
-  - логистика
-  - санкции
-  - рынок
-summary: "Расследование Belarusian Investigative Center: партии европейских моторных масел с конечным пунктом Монголия и Узбекистан оседали на складах под Минском. Как устроена схема «фальшивого транзита» и что она значит для рынка."
+- базовые масла
+- логистика
+- санкции
+- рынок
+summary: 'Расследование Belarusian Investigative Center: партии европейских моторных
+  масел с конечным пунктом Монголия и Узбекистан оседали на складах под Минском. Как
+  устроена схема «фальшивого транзита» и что она значит для рынка.'
 sources:
-  - https://investigatebel.org/en/investigations/eu-motor-oil-mongolia-belarus-transit
-  - https://investigatebel.org/ru/investigations/eu-motor-oil-mongolia-belarus-transit
-status: draft
+- https://investigatebel.org/en/investigations/eu-motor-oil-mongolia-belarus-transit
+- https://investigatebel.org/ru/investigations/eu-motor-oil-mongolia-belarus-transit
+status: approved
+slug: eu-oils-fake-transit
 ---
-
 3 декабря издание Belarusian Investigative Center (совместно с инициативой Rabochy Ruch, CyberPartisans и литовской 15min.lt) опубликовало расследование: партии европейских моторных масел, оформленные как поставки в Монголию и Узбекистан, в реальности не покидали Беларусь. Маршрут в документах — Каунас, дальше через Беларусь в Улан-Батор, почти 7000 км через три страны. Фактически грузы останавливались на складе у Минска.
 
 <!-- more -->
