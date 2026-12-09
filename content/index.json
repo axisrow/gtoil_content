@@ -3320,6 +3320,34 @@
     "path": "docs/blog/posts/2026-12-08-turbo-cooldown.md"
   },
   {
+    "slug": "assembly-lube",
+    "title": "Сборочная смазка: что наносят на детали при сборке мотора и почему это не моторное масло",
+    "date": "2026-12-09",
+    "rubric": "deep",
+    "tags": [
+      "сборочная смазка",
+      "капремонт",
+      "вкладыши",
+      "граничная смазка"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-09-assembly-lube.md"
+  },
+  {
+    "slug": "canister-heating",
+    "title": "Зимой канистру нужно греть на батарее: разбираем народный приём",
+    "date": "2026-12-09",
+    "rubric": "myth",
+    "tags": [
+      "масло",
+      "зима",
+      "мифы",
+      "хранение масла"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-09-canister-heating.md"
+  },
+  {
     "slug": "china-base-oil-output",
     "title": "Китайский выпуск базовых масел в ноябре упал до минимума за год: Group II ушла в обслуживание, Group III бьёт рекорды",
     "date": "2026-12-09",
@@ -3331,8 +3359,8 @@
       "Group III",
       "рынок"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-09/01-china-base-oil-output.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-09-china-base-oil-output.md"
   },
   {
     "slug": "marine-fcw",
@@ -3346,22 +3374,8 @@
       "TC-W3",
       "4T"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-09/02-marine-fcw.md"
-  },
-  {
-    "slug": "assembly-lube",
-    "title": "Сборочная смазка: что наносят на детали при сборке мотора и почему это не моторное масло",
-    "date": "2026-12-09",
-    "rubric": "deep",
-    "tags": [
-      "сборочная смазка",
-      "капремонт",
-      "вкладыши",
-      "граничная смазка"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-09/03-assembly-lube.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-09-marine-fcw.md"
   },
   {
     "slug": "oil-warranty",
@@ -3374,21 +3388,7 @@
       "допуски",
       "обслуживание"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-09/04-oil-warranty.md"
-  },
-  {
-    "slug": "canister-heating",
-    "title": "Зимой канистру нужно греть на батарее: разбираем народный приём",
-    "date": "2026-12-09",
-    "rubric": "myth",
-    "tags": [
-      "масло",
-      "зима",
-      "мифы",
-      "хранение масла"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-09/05-canister-heating.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-09-oil-warranty.md"
   }
 ]
