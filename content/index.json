@@ -3390,5 +3390,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-09-oil-warranty.md"
+  },
+  {
+    "slug": "api-licensing",
+    "title": "Как моторное масло получает лицензию API: тесты, аудит и кружок на канистре",
+    "date": "2026-12-11",
+    "rubric": "deep",
+    "tags": [
+      "API",
+      "лицензирование",
+      "спецификации",
+      "маркировка"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-11/01-api-licensing.md"
+  },
+  {
+    "slug": "blending-process",
+    "title": "Как делают моторное масло: от базовых масел до канистры на полке",
+    "date": "2026-12-11",
+    "rubric": "deep",
+    "tags": [
+      "производство",
+      "блендинг",
+      "базовые масла",
+      "пакет присадок"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-11/02-blending-process.md"
+  },
+  {
+    "slug": "gtl-bases",
+    "title": "GTL-базы: как из природного газа делают синтетическое масло",
+    "date": "2026-12-11",
+    "rubric": "deep",
+    "tags": [
+      "GTL",
+      "базовые масла",
+      "синтетика",
+      "Group III+"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-11/03-gtl-bases.md"
+  },
+  {
+    "slug": "oil-preheater",
+    "title": "Предпусковой подогреватель масла: стоит ли ставить и что учесть",
+    "date": "2026-12-11",
+    "rubric": "expert",
+    "tags": [
+      "зима",
+      "холодный пуск",
+      "подогреватель",
+      "тюнинг"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-11/04-oil-preheater.md"
+  },
+  {
+    "slug": "obd-oil-analyzer",
+    "title": "Гаджет-«анализатор масла» покажет износ мотора: почему верить нельзя",
+    "date": "2026-12-11",
+    "rubric": "myth",
+    "tags": [
+      "датчики",
+      "гаджеты",
+      "мифы",
+      "диагностика"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-11/05-obd-oil-analyzer.md"
   }
 ]
