@@ -3392,6 +3392,77 @@
     "path": "docs/blog/posts/2026-12-09-oil-warranty.md"
   },
   {
+    "slug": "base-oil-market-split",
+    "title": "Дефицит базовых масел расщепился: Group II дешевеет, Group III продолжает дорожать",
+    "date": "2026-12-10",
+    "rubric": "news",
+    "tags": [
+      "базовые масла",
+      "Group II",
+      "Group III",
+      "цены",
+      "рынок"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-10/01-base-oil-market-split.md"
+  },
+  {
+    "slug": "group-ii-plus-iii-plus",
+    "title": "Group II+ и Group III+: что за промежуточные базовые масла между группами",
+    "date": "2026-12-10",
+    "rubric": "deep",
+    "tags": [
+      "базовые масла",
+      "Group II+",
+      "Group III+",
+      "гидрокрекинг",
+      "синтетика"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-10/02-group-ii-plus-iii-plus.md"
+  },
+  {
+    "slug": "engine-viscosity-choice",
+    "title": "Как инженеры выбирают вязкость масла для нового мотора",
+    "date": "2026-12-10",
+    "rubric": "deep",
+    "tags": [
+      "вязкость",
+      "SAE",
+      "конструирование",
+      "HTHS"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-10/03-engine-viscosity-choice.md"
+  },
+  {
+    "slug": "axles-differentials-service",
+    "title": "Замена масла в мостах и раздатках: когда и чем обслуживать внедорожник",
+    "date": "2026-12-10",
+    "rubric": "expert",
+    "tags": [
+      "внедорожник",
+      "задний мост",
+      "раздатка",
+      "трансмиссионное масло"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-10/04-axles-differentials-service.md"
+  },
+  {
+    "slug": "flush-oil-driving",
+    "title": "На промывочном масле можно ездить несколько дней: почему это опасно",
+    "date": "2026-12-10",
+    "rubric": "myth",
+    "tags": [
+      "промывка",
+      "промывочное масло",
+      "мифы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-10/05-flush-oil-driving.md"
+  },
+  {
     "slug": "api-licensing",
     "title": "Как моторное масло получает лицензию API: тесты, аудит и кружок на канистре",
     "date": "2026-12-11",
