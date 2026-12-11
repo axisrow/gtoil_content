@@ -3392,6 +3392,20 @@
     "path": "docs/blog/posts/2026-12-09-oil-warranty.md"
   },
   {
+    "slug": "axles-differentials-service",
+    "title": "Замена масла в мостах и раздатках: когда и чем обслуживать внедорожник",
+    "date": "2026-12-10",
+    "rubric": "expert",
+    "tags": [
+      "внедорожник",
+      "задний мост",
+      "раздатка",
+      "трансмиссионное масло"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-10-axles-differentials-service.md"
+  },
+  {
     "slug": "base-oil-market-split",
     "title": "Дефицит базовых масел расщепился: Group II дешевеет, Group III продолжает дорожать",
     "date": "2026-12-10",
@@ -3403,8 +3417,35 @@
       "цены",
       "рынок"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-10/01-base-oil-market-split.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-10-base-oil-market-split.md"
+  },
+  {
+    "slug": "engine-viscosity-choice",
+    "title": "Как инженеры выбирают вязкость масла для нового мотора",
+    "date": "2026-12-10",
+    "rubric": "deep",
+    "tags": [
+      "вязкость",
+      "SAE",
+      "конструирование",
+      "HTHS"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-10-engine-viscosity-choice.md"
+  },
+  {
+    "slug": "flush-oil-driving",
+    "title": "На промывочном масле можно ездить несколько дней: почему это опасно",
+    "date": "2026-12-10",
+    "rubric": "myth",
+    "tags": [
+      "промывка",
+      "промывочное масло",
+      "мифы"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-10-flush-oil-driving.md"
   },
   {
     "slug": "group-ii-plus-iii-plus",
@@ -3418,49 +3459,8 @@
       "гидрокрекинг",
       "синтетика"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-10/02-group-ii-plus-iii-plus.md"
-  },
-  {
-    "slug": "engine-viscosity-choice",
-    "title": "Как инженеры выбирают вязкость масла для нового мотора",
-    "date": "2026-12-10",
-    "rubric": "deep",
-    "tags": [
-      "вязкость",
-      "SAE",
-      "конструирование",
-      "HTHS"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-10/03-engine-viscosity-choice.md"
-  },
-  {
-    "slug": "axles-differentials-service",
-    "title": "Замена масла в мостах и раздатках: когда и чем обслуживать внедорожник",
-    "date": "2026-12-10",
-    "rubric": "expert",
-    "tags": [
-      "внедорожник",
-      "задний мост",
-      "раздатка",
-      "трансмиссионное масло"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-10/04-axles-differentials-service.md"
-  },
-  {
-    "slug": "flush-oil-driving",
-    "title": "На промывочном масле можно ездить несколько дней: почему это опасно",
-    "date": "2026-12-10",
-    "rubric": "myth",
-    "tags": [
-      "промывка",
-      "промывочное масло",
-      "мифы"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-10/05-flush-oil-driving.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-10-group-ii-plus-iii-plus.md"
   },
   {
     "slug": "api-licensing",
