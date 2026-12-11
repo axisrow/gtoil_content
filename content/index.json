@@ -3402,8 +3402,8 @@
       "спецификации",
       "маркировка"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-11/01-api-licensing.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-11-api-licensing.md"
   },
   {
     "slug": "blending-process",
@@ -3416,8 +3416,8 @@
       "базовые масла",
       "пакет присадок"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-11/02-blending-process.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-11-blending-process.md"
   },
   {
     "slug": "gtl-bases",
@@ -3430,22 +3430,8 @@
       "синтетика",
       "Group III+"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-11/03-gtl-bases.md"
-  },
-  {
-    "slug": "oil-preheater",
-    "title": "Предпусковой подогреватель масла: стоит ли ставить и что учесть",
-    "date": "2026-12-11",
-    "rubric": "expert",
-    "tags": [
-      "зима",
-      "холодный пуск",
-      "подогреватель",
-      "тюнинг"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-11/04-oil-preheater.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-11-gtl-bases.md"
   },
   {
     "slug": "obd-oil-analyzer",
@@ -3458,7 +3444,21 @@
       "мифы",
       "диагностика"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-11/05-obd-oil-analyzer.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-11-obd-oil-analyzer.md"
+  },
+  {
+    "slug": "oil-preheater",
+    "title": "Предпусковой подогреватель масла: стоит ли ставить и что учесть",
+    "date": "2026-12-11",
+    "rubric": "expert",
+    "tags": [
+      "зима",
+      "холодный пуск",
+      "подогреватель",
+      "тюнинг"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-11-oil-preheater.md"
   }
 ]
