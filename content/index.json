@@ -3543,50 +3543,8 @@
       "цены",
       "Россия"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-12/01-autostat-oil-prices.md"
-  },
-  {
-    "slug": "dust-and-oil",
-    "title": "Пыль и масло: как абразив попадает в картер и что с этим делает фильтр",
-    "date": "2026-12-12",
-    "rubric": "deep",
-    "tags": [
-      "пыль",
-      "износ",
-      "воздушный фильтр",
-      "тяжёлые условия"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-12/02-dust-and-oil.md"
-  },
-  {
-    "slug": "high-temp-greases",
-    "title": "Высокотемпературные смазки: чем держат печи и подшипники при 1000 градусах",
-    "date": "2026-12-12",
-    "rubric": "deep",
-    "tags": [
-      "пластичные смазки",
-      "высокие температуры",
-      "графит",
-      "керамические пасты"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-12/03-high-temp-greases.md"
-  },
-  {
-    "slug": "winter-kit",
-    "title": "Зимний набор автомобилиста: что из масел и жидкостей возить с собой",
-    "date": "2026-12-12",
-    "rubric": "expert",
-    "tags": [
-      "зима",
-      "доливка",
-      "антифриз",
-      "омыватель"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-12/04-winter-kit.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-12-autostat-oil-prices.md"
   },
   {
     "slug": "chainsaw-chain-oil",
@@ -3599,7 +3557,49 @@
       "отработка",
       "мифы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-12/05-chainsaw-chain-oil.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-12-chainsaw-chain-oil.md"
+  },
+  {
+    "slug": "dust-and-oil",
+    "title": "Пыль и масло: как абразив попадает в картер и что с этим делает фильтр",
+    "date": "2026-12-12",
+    "rubric": "deep",
+    "tags": [
+      "пыль",
+      "износ",
+      "воздушный фильтр",
+      "тяжёлые условия"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-12-dust-and-oil.md"
+  },
+  {
+    "slug": "high-temp-greases",
+    "title": "Высокотемпературные смазки: чем держат печи и подшипники при 1000 градусах",
+    "date": "2026-12-12",
+    "rubric": "deep",
+    "tags": [
+      "пластичные смазки",
+      "высокие температуры",
+      "графит",
+      "керамические пасты"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-12-high-temp-greases.md"
+  },
+  {
+    "slug": "winter-kit",
+    "title": "Зимний набор автомобилиста: что из масел и жидкостей возить с собой",
+    "date": "2026-12-12",
+    "rubric": "expert",
+    "tags": [
+      "зима",
+      "доливка",
+      "антифриз",
+      "омыватель"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-12-winter-kit.md"
   }
 ]
