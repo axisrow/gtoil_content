@@ -3613,36 +3613,8 @@
       "спецификации",
       "грузовой транспорт"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-13/01-acea-f02-e13.md"
-  },
-  {
-    "slug": "fas-oil-market",
-    "title": "ФАС проверит рынок моторных масел: что значит антимонопольный анализ",
-    "date": "2026-12-13",
-    "rubric": "news",
-    "tags": [
-      "ФАС",
-      "рынок масел",
-      "цены",
-      "конкуренция"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-13/02-fas-oil-market.md"
-  },
-  {
-    "slug": "turbine-oils",
-    "title": "Турбинные масла: почему турбине нужно масло, которое не боится воды",
-    "date": "2026-12-13",
-    "rubric": "deep",
-    "tags": [
-      "турбинные масла",
-      "индустриальные масла",
-      "деэмульгация",
-      "подшипники скольжения"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-13/03-turbine-oils.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-13-acea-f02-e13.md"
   },
   {
     "slug": "caliper-grease",
@@ -3655,8 +3627,22 @@
       "суппорт",
       "обслуживание"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-13/04-caliper-grease.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-13-caliper-grease.md"
+  },
+  {
+    "slug": "fas-oil-market",
+    "title": "ФАС проверит рынок моторных масел: что значит антимонопольный анализ",
+    "date": "2026-12-13",
+    "rubric": "news",
+    "tags": [
+      "ФАС",
+      "рынок масел",
+      "цены",
+      "конкуренция"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-13-fas-oil-market.md"
   },
   {
     "slug": "oiled-air-filter-myth",
@@ -3669,7 +3655,21 @@
       "масляная пропитка",
       "впуск"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-13/05-oiled-air-filter-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-13-oiled-air-filter-myth.md"
+  },
+  {
+    "slug": "turbine-oils",
+    "title": "Турбинные масла: почему турбине нужно масло, которое не боится воды",
+    "date": "2026-12-13",
+    "rubric": "deep",
+    "tags": [
+      "турбинные масла",
+      "индустриальные масла",
+      "деэмульгация",
+      "подшипники скольжения"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-13-turbine-oils.md"
   }
 ]
