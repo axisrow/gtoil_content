@@ -3671,5 +3671,77 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-13-turbine-oils.md"
+  },
+  {
+    "slug": "china-mpao-standards",
+    "title": "Китай ввёл первые отраслевые стандарты на металлоценовые ПАО",
+    "date": "2026-12-14",
+    "rubric": "news",
+    "tags": [
+      "Китай",
+      "базовые масла",
+      "ПАО",
+      "стандарты",
+      "синтетика"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-14/01-china-mpao-standards.md"
+  },
+  {
+    "slug": "clariant-ashland",
+    "title": "Clariant покупает Ashland за 4,7 млрд долларов: поставщики присадок консолидируются",
+    "date": "2026-12-14",
+    "rubric": "news",
+    "tags": [
+      "присадки",
+      "M&A",
+      "Clariant",
+      "Ashland",
+      "спецхимия"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-14/02-clariant-ashland.md"
+  },
+  {
+    "slug": "transformer-oils",
+    "title": "Трансформаторные масла: изоляция и охлаждение вместо трения",
+    "date": "2026-12-14",
+    "rubric": "deep",
+    "tags": [
+      "трансформаторные масла",
+      "индустриальные масла",
+      "изоляция",
+      "анализ масла"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-14/03-transformer-oils.md"
+  },
+  {
+    "slug": "hub-bearing-grease",
+    "title": "Ступичные подшипники: почему смазку внутри не меняют и когда узел под замену",
+    "date": "2026-12-14",
+    "rubric": "expert",
+    "tags": [
+      "ступичный подшипник",
+      "смазки",
+      "ходовая часть",
+      "обслуживание"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-14/04-hub-bearing-grease.md"
+  },
+  {
+    "slug": "stop-leak-myth",
+    "title": "Присадка-стоп-течь вернёт сальники: разбираем миф",
+    "date": "2026-12-14",
+    "rubric": "myth",
+    "tags": [
+      "присадки",
+      "сальники",
+      "течи масла",
+      "мифы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-14/05-stop-leak-myth.md"
   }
 ]
