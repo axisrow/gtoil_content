@@ -3745,6 +3745,20 @@
     "path": "docs/blog/posts/2026-12-15-stou-utto-tractor-oils.md"
   },
   {
+    "slug": "hood-blanket",
+    "title": "Автоодеяло на капот: помогает мотору зимой или вредит",
+    "date": "2026-12-16",
+    "rubric": "expert",
+    "tags": [
+      "автоодеяло",
+      "зимняя эксплуатация",
+      "холодный пуск",
+      "аккумулятор"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-16-hood-blanket.md"
+  },
+  {
     "slug": "oil-four-month-low",
     "title": "Нефть упала до минимума за четыре месяца: избыток оказался важнее сокращений ОПЕК",
     "date": "2026-12-16",
@@ -3755,8 +3769,8 @@
       "базовые масла",
       "ОПЕК"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-16/01-oil-four-month-low.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-16-oil-four-month-low.md"
   },
   {
     "slug": "pag-base-oils",
@@ -3770,8 +3784,8 @@
       "редукторные масла",
       "синтетика"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-16/02-pag-base-oils.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-16-pag-base-oils.md"
   },
   {
     "slug": "shock-absorber-oil",
@@ -3784,22 +3798,8 @@
       "масла",
       "демпфирование"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-16/03-shock-absorber-oil.md"
-  },
-  {
-    "slug": "hood-blanket",
-    "title": "Автоодеяло на капот: помогает мотору зимой или вредит",
-    "date": "2026-12-16",
-    "rubric": "expert",
-    "tags": [
-      "автоодеяло",
-      "зимняя эксплуатация",
-      "холодный пуск",
-      "аккумулятор"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-16/04-hood-blanket.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-16-shock-absorber-oil.md"
   },
   {
     "slug": "soviet-oils-myth",
@@ -3812,7 +3812,7 @@
       "советские масла",
       "качество"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-16/05-soviet-oils-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-16-soviet-oils-myth.md"
   }
 ]
