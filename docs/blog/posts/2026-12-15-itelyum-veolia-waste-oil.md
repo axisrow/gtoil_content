@@ -1,17 +1,25 @@
 ---
-title: "Itelyum забирает у Veolia французский бизнес по сбору отработанных масел"
+title: Itelyum забирает у Veolia французский бизнес по сбору отработанных масел
 date: 2026-12-15
 rubric: news
 categories:
-  - Новости
-tags: [регенерация, отработанное масло, M&A, Европа, циркулярная экономика]
-summary: "Итальянская Itelyum договорилась о покупке трёх французских бизнесов Veolia — Osilub, Sevia и Faure Collecte d'Huiles. Вместе они образуют ведущую в Франции платформу по сбору и переработке отработанных масел. Закрытие сделки ожидается в декабре 2026 года."
+- Новости
+tags:
+- регенерация
+- отработанное масло
+- M&A
+- Европа
+- циркулярная экономика
+summary: Итальянская Itelyum договорилась о покупке трёх французских бизнесов Veolia
+  — Osilub, Sevia и Faure Collecte d'Huiles. Вместе они образуют ведущую в Франции
+  платформу по сбору и переработке отработанных масел. Закрытие сделки ожидается в
+  декабре 2026 года.
 sources:
-  - https://www.itelyum.com/en/press_releases/circular-economy-itelyum-accelerates-european-expansion-with-agreement-to-acquire-veolias-french-used-oil-and-tire-recycling-businesses
-  - https://www.lubesngreases.com/lubereport-americas/11_48/itelyum-to-acquire-veolias-french-waste-oil-assets
-status: draft
+- https://www.itelyum.com/en/press_releases/circular-economy-itelyum-accelerates-european-expansion-with-agreement-to-acquire-veolias-french-used-oil-and-tire-recycling-businesses
+- https://www.lubesngreases.com/lubereport-americas/11_48/itelyum-to-acquire-veolias-french-waste-oil-assets
+status: approved
+slug: itelyum-veolia-waste-oil
 ---
-
 Итальянская Itelyum, один из крупнейших европейских переработчиков отработанных масел, договорилась о покупке у французского гиганта Veolia сразу трёх бизнесов в Франции. Суть сделки — не мощности, а сеть: собирается интегрированная платформа, которая контролирует весь путь отработанного масла — от гаража и сервисного подъёмника до регенерированного базового масла.
 
 <!-- more -->

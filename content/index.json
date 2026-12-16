@@ -3673,6 +3673,20 @@
     "path": "docs/blog/posts/2026-12-13-turbine-oils.md"
   },
   {
+    "slug": "door-seals-winter",
+    "title": "Уплотнители дверей зимой: чем смазывать, чтобы двери не примерзали",
+    "date": "2026-12-15",
+    "rubric": "expert",
+    "tags": [
+      "уплотнители",
+      "зимняя эксплуатация",
+      "силиконовая смазка",
+      "обслуживание"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-15-door-seals-winter.md"
+  },
+  {
     "slug": "itelyum-veolia-waste-oil",
     "title": "Itelyum забирает у Veolia французский бизнес по сбору отработанных масел",
     "date": "2026-12-15",
@@ -3684,8 +3698,36 @@
       "Европа",
       "циркулярная экономика"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-15/01-itelyum-veolia-waste-oil.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-15-itelyum-veolia-waste-oil.md"
+  },
+  {
+    "slug": "penetrating-spray-myth",
+    "title": "«Вэдэшка» — универсальная смазка: почему это не так",
+    "date": "2026-12-15",
+    "rubric": "myth",
+    "tags": [
+      "проникающие аэрозоли",
+      "смазки",
+      "мифы",
+      "обслуживание"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-15-penetrating-spray-myth.md"
+  },
+  {
+    "slug": "refrigeration-oils",
+    "title": "Рефрижераторные масла: чем смазывают компрессоры холода",
+    "date": "2026-12-15",
+    "rubric": "deep",
+    "tags": [
+      "рефрижераторные масла",
+      "холодильные компрессоры",
+      "хладагенты",
+      "индустриальные масла"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-15-refrigeration-oils.md"
   },
   {
     "slug": "stou-utto-tractor-oils",
@@ -3699,49 +3741,7 @@
       "тракторные масла",
       "трансмиссионные масла"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-15/02-stou-utto-tractor-oils.md"
-  },
-  {
-    "slug": "refrigeration-oils",
-    "title": "Рефрижераторные масла: чем смазывают компрессоры холода",
-    "date": "2026-12-15",
-    "rubric": "deep",
-    "tags": [
-      "рефрижераторные масла",
-      "холодильные компрессоры",
-      "хладагенты",
-      "индустриальные масла"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-15/03-refrigeration-oils.md"
-  },
-  {
-    "slug": "door-seals-winter",
-    "title": "Уплотнители дверей зимой: чем смазывать, чтобы двери не примерзали",
-    "date": "2026-12-15",
-    "rubric": "expert",
-    "tags": [
-      "уплотнители",
-      "зимняя эксплуатация",
-      "силиконовая смазка",
-      "обслуживание"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-15/04-door-seals-winter.md"
-  },
-  {
-    "slug": "penetrating-spray-myth",
-    "title": "«Вэдэшка» — универсальная смазка: почему это не так",
-    "date": "2026-12-15",
-    "rubric": "myth",
-    "tags": [
-      "проникающие аэрозоли",
-      "смазки",
-      "мифы",
-      "обслуживание"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-15/05-penetrating-spray-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-15-stou-utto-tractor-oils.md"
   }
 ]
