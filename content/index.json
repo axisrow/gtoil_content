@@ -3826,50 +3826,8 @@
       "рынок",
       "смазочные материалы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-17/01-base-oil-vs-lubricant-prices.md"
-  },
-  {
-    "slug": "wind-turbine-gearbox",
-    "title": "Редуктор ветряка: почему это самое нагруженное редукторное масло",
-    "date": "2026-12-17",
-    "rubric": "deep",
-    "tags": [
-      "ветроэнергетика",
-      "редукторные масла",
-      "индустриальные масла",
-      "микропиттинг"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-17/02-wind-turbine-gearbox.md"
-  },
-  {
-    "slug": "molybdenum-friction",
-    "title": "Молибден в моторном масле: химия или маркетинг",
-    "date": "2026-12-17",
-    "rubric": "deep",
-    "tags": [
-      "молибден",
-      "модификаторы трения",
-      "присадки",
-      "моторные масла"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-17/03-molybdenum-friction.md"
-  },
-  {
-    "slug": "generator-oil",
-    "title": "Масло для бензинового генератора: что учесть при выборе и замене",
-    "date": "2026-12-17",
-    "rubric": "expert",
-    "tags": [
-      "генератор",
-      "малая техника",
-      "замена масла",
-      "моточасы"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-17/04-generator-oil.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-17-base-oil-vs-lubricant-prices.md"
   },
   {
     "slug": "bulk-oil-myth",
@@ -3882,7 +3840,49 @@
       "покупка масла",
       "мифы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-17/05-bulk-oil-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-17-bulk-oil-myth.md"
+  },
+  {
+    "slug": "generator-oil",
+    "title": "Масло для бензинового генератора: что учесть при выборе и замене",
+    "date": "2026-12-17",
+    "rubric": "expert",
+    "tags": [
+      "генератор",
+      "малая техника",
+      "замена масла",
+      "моточасы"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-17-generator-oil.md"
+  },
+  {
+    "slug": "molybdenum-friction",
+    "title": "Молибден в моторном масле: химия или маркетинг",
+    "date": "2026-12-17",
+    "rubric": "deep",
+    "tags": [
+      "молибден",
+      "модификаторы трения",
+      "присадки",
+      "моторные масла"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-17-molybdenum-friction.md"
+  },
+  {
+    "slug": "wind-turbine-gearbox",
+    "title": "Редуктор ветряка: почему это самое нагруженное редукторное масло",
+    "date": "2026-12-17",
+    "rubric": "deep",
+    "tags": [
+      "ветроэнергетика",
+      "редукторные масла",
+      "индустриальные масла",
+      "микропиттинг"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-17-wind-turbine-gearbox.md"
   }
 ]
