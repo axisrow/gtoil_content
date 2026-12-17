@@ -3814,5 +3814,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-16-soviet-oils-myth.md"
+  },
+  {
+    "slug": "base-oil-vs-lubricant-prices",
+    "title": "Цены на базовые масла отступают, а готовые смазки продолжают дорожать",
+    "date": "2026-12-17",
+    "rubric": "news",
+    "tags": [
+      "базовые масла",
+      "цены",
+      "рынок",
+      "смазочные материалы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-17/01-base-oil-vs-lubricant-prices.md"
+  },
+  {
+    "slug": "wind-turbine-gearbox",
+    "title": "Редуктор ветряка: почему это самое нагруженное редукторное масло",
+    "date": "2026-12-17",
+    "rubric": "deep",
+    "tags": [
+      "ветроэнергетика",
+      "редукторные масла",
+      "индустриальные масла",
+      "микропиттинг"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-17/02-wind-turbine-gearbox.md"
+  },
+  {
+    "slug": "molybdenum-friction",
+    "title": "Молибден в моторном масле: химия или маркетинг",
+    "date": "2026-12-17",
+    "rubric": "deep",
+    "tags": [
+      "молибден",
+      "модификаторы трения",
+      "присадки",
+      "моторные масла"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-17/03-molybdenum-friction.md"
+  },
+  {
+    "slug": "generator-oil",
+    "title": "Масло для бензинового генератора: что учесть при выборе и замене",
+    "date": "2026-12-17",
+    "rubric": "expert",
+    "tags": [
+      "генератор",
+      "малая техника",
+      "замена масла",
+      "моточасы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-17/04-generator-oil.md"
+  },
+  {
+    "slug": "bulk-oil-myth",
+    "title": "Масло наливом из бочки такое же, как в канистре: почему это риск",
+    "date": "2026-12-17",
+    "rubric": "myth",
+    "tags": [
+      "наливные масла",
+      "контрафакт",
+      "покупка масла",
+      "мифы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-17/05-bulk-oil-myth.md"
   }
 ]
