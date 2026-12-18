@@ -3886,19 +3886,18 @@
     "path": "docs/blog/posts/2026-12-17-wind-turbine-gearbox.md"
   },
   {
-    "slug": "base-oil-2027-outlook",
-    "title": "Профицит Group I и II сохранится, восстановление Group III отстаёт: прогноз рынка до 2027 года",
+    "slug": "antigel-depressants",
+    "title": "Антигели и депрессоры: как работает химия низких температур",
     "date": "2026-12-18",
-    "rubric": "news",
+    "rubric": "deep",
     "tags": [
-      "базовые масла",
-      "Group III",
-      "рынок",
-      "прогноз",
-      "S&P Global"
+      "депрессорные присадки",
+      "антигели",
+      "дизельное топливо",
+      "низкотемпературные свойства"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-18/01-base-oil-2027-outlook.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-18-antigel-depressants.md"
   },
   {
     "slug": "aviation-oils",
@@ -3911,22 +3910,23 @@
       "турбинные масла",
       "спецтехника"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-18/02-aviation-oils.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-18-aviation-oils.md"
   },
   {
-    "slug": "antigel-depressants",
-    "title": "Антигели и депрессоры: как работает химия низких температур",
+    "slug": "base-oil-2027-outlook",
+    "title": "Профицит Group I и II сохранится, восстановление Group III отстаёт: прогноз рынка до 2027 года",
     "date": "2026-12-18",
-    "rubric": "deep",
+    "rubric": "news",
     "tags": [
-      "депрессорные присадки",
-      "антигели",
-      "дизельное топливо",
-      "низкотемпературные свойства"
+      "базовые масла",
+      "Group III",
+      "рынок",
+      "прогноз",
+      "S&P Global"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-18/03-antigel-depressants.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-18-base-oil-2027-outlook.md"
   },
   {
     "slug": "frozen-locks",
@@ -3939,8 +3939,8 @@
       "смазки",
       "обслуживание"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-18/04-frozen-locks.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-18-frozen-locks.md"
   },
   {
     "slug": "kerosene-diesel-myth",
@@ -3954,7 +3954,7 @@
       "мифы",
       "зимняя эксплуатация"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-18/05-kerosene-diesel-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-18-kerosene-diesel-myth.md"
   }
 ]

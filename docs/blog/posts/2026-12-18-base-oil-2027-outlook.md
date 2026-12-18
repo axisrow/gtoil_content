@@ -1,17 +1,26 @@
 ---
-title: "Профицит Group I и II сохранится, восстановление Group III отстаёт: прогноз рынка до 2027 года"
+title: 'Профицит Group I и II сохранится, восстановление Group III отстаёт: прогноз
+  рынка до 2027 года'
 date: 2026-12-18
 rubric: news
 categories:
-  - Новости
-tags: [базовые масла, Group III, рынок, прогноз, S&P Global]
-summary: "В отраслевом прогнозе до 2027 года S&P Global фиксирует расщепление рынка базовых масел: профицит Group I и II сохранится, а восстановление дефицитной Group III отстаёт. Для покупателя это значит: синтетика не подешевеет быстро, обычные группы — в избытке."
+- Новости
+tags:
+- базовые масла
+- Group III
+- рынок
+- прогноз
+- S&P Global
+summary: 'В отраслевом прогнозе до 2027 года S&P Global фиксирует расщепление рынка
+  базовых масел: профицит Group I и II сохранится, а восстановление дефицитной Group
+  III отстаёт. Для покупателя это значит: синтетика не подешевеет быстро, обычные
+  группы — в избытке.'
 sources:
-  - https://www.argusmedia.com/en/news-and-insights/latest-market-news/2771309-viewpoint-base-oils-oversupply-tightens-us-margins
-  - https://www.lubesngreases.com/bor-americas/weekly-americas-base-oil-price-report-96
-status: draft
+- https://www.argusmedia.com/en/news-and-insights/latest-market-news/2771309-viewpoint-base-oils-oversupply-tightens-us-margins
+- https://www.lubesngreases.com/bor-americas/weekly-americas-base-oil-price-report-96
+status: approved
+slug: base-oil-2027-outlook
 ---
-
 В серии годовых прогнозов S&P Global для сырьевых рынков базовые масла вошли с расщеплённой картиной: восстановление дефицитной группы III отстаёт, тогда как профицит групп I и II сохранится. Это продолжение сюжета, который рынок прожил весь год, — и для покупателя он означает вполне конкретные последствия на полке.
 
 <!-- more -->
