@@ -3958,20 +3958,6 @@
     "path": "docs/blog/posts/2026-12-18-kerosene-diesel-myth.md"
   },
   {
-    "slug": "die-casting-lubricants",
-    "title": "Смазки для литья под давлением растут вслед за алюминиевыми деталями: прогноз до 2035 года",
-    "date": "2026-12-19",
-    "rubric": "news",
-    "tags": [
-      "индустриальные смазки",
-      "литьё под давлением",
-      "алюминий",
-      "прогноз рынка"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-19/01-die-casting-lubricants.md"
-  },
-  {
     "slug": "cable-oils",
     "title": "Кабельные масла: как бумага и масло держат напряжение под землёй",
     "date": "2026-12-19",
@@ -3982,36 +3968,22 @@
       "изоляция",
       "индустриальные масла"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-19/02-cable-oils.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-19-cable-oils.md"
   },
   {
-    "slug": "spindle-oils",
-    "title": "Веретённые и шпиндельные масла: для высоких оборотов и точности",
+    "slug": "die-casting-lubricants",
+    "title": "Смазки для литья под давлением растут вслед за алюминиевыми деталями: прогноз до 2035 года",
     "date": "2026-12-19",
-    "rubric": "deep",
+    "rubric": "news",
     "tags": [
-      "веретённые масла",
-      "шпиндельные масла",
-      "индустриальные масла",
-      "станки"
+      "индустриальные смазки",
+      "литьё под давлением",
+      "алюминий",
+      "прогноз рынка"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-19/03-spindle-oils.md"
-  },
-  {
-    "slug": "jack-oil",
-    "title": "Масло в домкрате: чем заправлять и когда менять",
-    "date": "2026-12-19",
-    "rubric": "expert",
-    "tags": [
-      "домкрат",
-      "гидравлика",
-      "смазки",
-      "обслуживание"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-19/04-jack-oil.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-19-die-casting-lubricants.md"
   },
   {
     "slug": "jack-fluid-myth",
@@ -4024,7 +3996,35 @@
       "мифы",
       "тормозная жидкость"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-19/05-jack-fluid-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-19-jack-fluid-myth.md"
+  },
+  {
+    "slug": "jack-oil",
+    "title": "Масло в домкрате: чем заправлять и когда менять",
+    "date": "2026-12-19",
+    "rubric": "expert",
+    "tags": [
+      "домкрат",
+      "гидравлика",
+      "смазки",
+      "обслуживание"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-19-jack-oil.md"
+  },
+  {
+    "slug": "spindle-oils",
+    "title": "Веретённые и шпиндельные масла: для высоких оборотов и точности",
+    "date": "2026-12-19",
+    "rubric": "deep",
+    "tags": [
+      "веретённые масла",
+      "шпиндельные масла",
+      "индустриальные масла",
+      "станки"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-19-spindle-oils.md"
   }
 ]
