@@ -4028,34 +4028,6 @@
     "path": "docs/blog/posts/2026-12-19-spindle-oils.md"
   },
   {
-    "slug": "u-joints",
-    "title": "Крестовины кардана: почему их перестали шприцевать",
-    "date": "2026-12-20",
-    "rubric": "deep",
-    "tags": [
-      "крестовины",
-      "карданный вал",
-      "смазки",
-      "трансмиссия"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-20/01-u-joints.md"
-  },
-  {
-    "slug": "rail-lubricants",
-    "title": "Рельсовые смазки: где поезд трётся о рельс",
-    "date": "2026-12-20",
-    "rubric": "deep",
-    "tags": [
-      "рельсовые смазки",
-      "железная дорога",
-      "индустриальные смазки",
-      "гребнесмазывание"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-20/02-rail-lubricants.md"
-  },
-  {
     "slug": "bearing-shells",
     "title": "Вкладыши коленвала: почему проворачиваются и как их спасает масло",
     "date": "2026-12-20",
@@ -4066,8 +4038,8 @@
       "подшипники скольжения",
       "моторное масло"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-20/03-bearing-shells.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-20-bearing-shells.md"
   },
   {
     "slug": "control-cables",
@@ -4080,8 +4052,8 @@
       "смазки",
       "обслуживание"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-20/04-control-cables.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-20-control-cables.md"
   },
   {
     "slug": "fuel-saver-myth",
@@ -4094,7 +4066,35 @@
       "мифы",
       "расход топлива"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-20/05-fuel-saver-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-20-fuel-saver-myth.md"
+  },
+  {
+    "slug": "rail-lubricants",
+    "title": "Рельсовые смазки: где поезд трётся о рельс",
+    "date": "2026-12-20",
+    "rubric": "deep",
+    "tags": [
+      "рельсовые смазки",
+      "железная дорога",
+      "индустриальные смазки",
+      "гребнесмазывание"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-20-rail-lubricants.md"
+  },
+  {
+    "slug": "u-joints",
+    "title": "Крестовины кардана: почему их перестали шприцевать",
+    "date": "2026-12-20",
+    "rubric": "deep",
+    "tags": [
+      "крестовины",
+      "карданный вал",
+      "смазки",
+      "трансмиссия"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-20-u-joints.md"
   }
 ]
