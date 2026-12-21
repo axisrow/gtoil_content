@@ -1,17 +1,25 @@
 ---
-title: "Clariant покупает Ashland за 4,7 млрд долларов: поставщики присадок консолидируются"
+title: 'Clariant покупает Ashland за 4,7 млрд долларов: поставщики присадок консолидируются'
 date: 2026-12-14
 rubric: news
 categories:
-  - Новости
-tags: [присадки, M&A, Clariant, Ashland, спецхимия]
-summary: "Швейцарская Clariant договорилась о покупке американской Ashland: сделка на 4,7 млрд долларов наличными, закрытие ожидается к концу 2027 года. Поставщики специальных присадок — сырья для масел и СОЖ — продолжают объединяться, и это влияет на всю отрасль."
+- Новости
+tags:
+- присадки
+- M&A
+- Clariant
+- Ashland
+- спецхимия
+summary: 'Швейцарская Clariant договорилась о покупке американской Ashland: сделка
+  на 4,7 млрд долларов наличными, закрытие ожидается к концу 2027 года. Поставщики
+  специальных присадок — сырья для масел и СОЖ — продолжают объединяться, и это влияет
+  на всю отрасль.'
 sources:
-  - https://www.clariant.com/en/Corporate/News/2026/11/Clariant-to-become-a-global-Consumer-Solutions-leader-through-the-acquisition-of-Ashland-and-the-div
-  - https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30
-status: draft
+- https://www.clariant.com/en/Corporate/News/2026/11/Clariant-to-become-a-global-Consumer-Solutions-leader-through-the-acquisition-of-Ashland-and-the-div
+- https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30
+status: approved
+slug: clariant-ashland
 ---
-
 Швейцарский производитель специальных химических продуктов Clariant договорился о покупке американской Ashland — сделки на 4,7 млрд долларов. Для покупателей масел это новость из «второго эшелона»: ни Clariant, ни Ashland не продают канистры на полках. Но обе компании делают то, из чего канистры собираются: специальные присадки и компоненты рецептур.
 
 <!-- more -->

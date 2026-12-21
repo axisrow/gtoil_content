@@ -3684,8 +3684,8 @@
       "стандарты",
       "синтетика"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-14/01-china-mpao-standards.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-14-china-mpao-standards.md"
   },
   {
     "slug": "clariant-ashland",
@@ -3699,22 +3699,8 @@
       "Ashland",
       "спецхимия"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-14/02-clariant-ashland.md"
-  },
-  {
-    "slug": "transformer-oils",
-    "title": "Трансформаторные масла: изоляция и охлаждение вместо трения",
-    "date": "2026-12-14",
-    "rubric": "deep",
-    "tags": [
-      "трансформаторные масла",
-      "индустриальные масла",
-      "изоляция",
-      "анализ масла"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-14/03-transformer-oils.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-14-clariant-ashland.md"
   },
   {
     "slug": "hub-bearing-grease",
@@ -3727,8 +3713,8 @@
       "ходовая часть",
       "обслуживание"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-14/04-hub-bearing-grease.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-14-hub-bearing-grease.md"
   },
   {
     "slug": "stop-leak-myth",
@@ -3741,8 +3727,22 @@
       "течи масла",
       "мифы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-14/05-stop-leak-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-14-stop-leak-myth.md"
+  },
+  {
+    "slug": "transformer-oils",
+    "title": "Трансформаторные масла: изоляция и охлаждение вместо трения",
+    "date": "2026-12-14",
+    "rubric": "deep",
+    "tags": [
+      "трансформаторные масла",
+      "индустриальные масла",
+      "изоляция",
+      "анализ масла"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-14-transformer-oils.md"
   },
   {
     "slug": "door-seals-winter",
