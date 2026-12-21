@@ -4108,36 +4108,8 @@
       "эмульсии",
       "индустриальные жидкости"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-21/01-coolants.md"
-  },
-  {
-    "slug": "snowmobile-oil",
-    "title": "Масло для снегохода: чем отличается от мотоциклетного и садового",
-    "date": "2026-12-21",
-    "rubric": "deep",
-    "tags": [
-      "снегоход",
-      "двухтактные масла",
-      "мототехника",
-      "зимняя эксплуатация"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-21/02-snowmobile-oil.md"
-  },
-  {
-    "slug": "oil-pickup",
-    "title": "Маслозаборник: почему мотор теряет давление на крене и кочке",
-    "date": "2026-12-21",
-    "rubric": "deep",
-    "tags": [
-      "маслозаборник",
-      "масляный насос",
-      "масляное голодание",
-      "картер"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-21/03-oil-pickup.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-21-coolants.md"
   },
   {
     "slug": "copper-grease",
@@ -4150,8 +4122,36 @@
       "резьбы",
       "смазки"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-21/04-copper-grease.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-21-copper-grease.md"
+  },
+  {
+    "slug": "oil-pickup",
+    "title": "Маслозаборник: почему мотор теряет давление на крене и кочке",
+    "date": "2026-12-21",
+    "rubric": "deep",
+    "tags": [
+      "маслозаборник",
+      "масляный насос",
+      "масляное голодание",
+      "картер"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-21-oil-pickup.md"
+  },
+  {
+    "slug": "snowmobile-oil",
+    "title": "Масло для снегохода: чем отличается от мотоциклетного и садового",
+    "date": "2026-12-21",
+    "rubric": "deep",
+    "tags": [
+      "снегоход",
+      "двухтактные масла",
+      "мототехника",
+      "зимняя эксплуатация"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-21-snowmobile-oil.md"
   },
   {
     "slug": "two-stroke-myth",
@@ -4164,7 +4164,7 @@
       "лодочные масла",
       "мототехника"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-21/05-two-stroke-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-21-two-stroke-myth.md"
   }
 ]
