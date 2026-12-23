@@ -4240,46 +4240,18 @@
     "path": "docs/blog/posts/2026-12-21-two-stroke-myth.md"
   },
   {
-    "slug": "re-hpcl-recycling",
-    "title": "Royal Enfield и HPCL запустили замкнутый цикл утилизации отработки: пилот собрал 26 тысяч литров",
+    "slug": "brake-fluid-myth",
+    "title": "Тормозная жидкость вечная: разбираем миф",
     "date": "2026-12-22",
-    "rubric": "news",
+    "rubric": "myth",
     "tags": [
-      "отработанное масло",
-      "регенерация",
-      "OEM",
-      "Индия",
-      "циркулярная экономика"
+      "тормозная жидкость",
+      "эксплуатационные жидкости",
+      "мифы",
+      "безопасность"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-22/01-re-hpcl-recycling.md"
-  },
-  {
-    "slug": "pneumatic-oils",
-    "title": "Пневматические масла: чем смазывают пневмоинструмент",
-    "date": "2026-12-22",
-    "rubric": "deep",
-    "tags": [
-      "пневматические масла",
-      "пневмоинструмент",
-      "индустриальные смазки"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-22/02-pneumatic-oils.md"
-  },
-  {
-    "slug": "two-stroke-feed",
-    "title": "Впрыск масла против смеси: как двухтактник получает смазку",
-    "date": "2026-12-22",
-    "rubric": "deep",
-    "tags": [
-      "двухтактные масла",
-      "впрыск масла",
-      "premix",
-      "мототехника"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-22/03-two-stroke-feed.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-22-brake-fluid-myth.md"
   },
   {
     "slug": "moto-chain",
@@ -4292,21 +4264,49 @@
       "смазки",
       "обслуживание"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-22/04-moto-chain.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-22-moto-chain.md"
   },
   {
-    "slug": "brake-fluid-myth",
-    "title": "Тормозная жидкость вечная: разбираем миф",
+    "slug": "pneumatic-oils",
+    "title": "Пневматические масла: чем смазывают пневмоинструмент",
     "date": "2026-12-22",
-    "rubric": "myth",
+    "rubric": "deep",
     "tags": [
-      "тормозная жидкость",
-      "эксплуатационные жидкости",
-      "мифы",
-      "безопасность"
+      "пневматические масла",
+      "пневмоинструмент",
+      "индустриальные смазки"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-22/05-brake-fluid-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-22-pneumatic-oils.md"
+  },
+  {
+    "slug": "re-hpcl-recycling",
+    "title": "Royal Enfield и HPCL запустили замкнутый цикл утилизации отработки: пилот собрал 26 тысяч литров",
+    "date": "2026-12-22",
+    "rubric": "news",
+    "tags": [
+      "отработанное масло",
+      "регенерация",
+      "OEM",
+      "Индия",
+      "циркулярная экономика"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-22-re-hpcl-recycling.md"
+  },
+  {
+    "slug": "two-stroke-feed",
+    "title": "Впрыск масла против смеси: как двухтактник получает смазку",
+    "date": "2026-12-22",
+    "rubric": "deep",
+    "tags": [
+      "двухтактные масла",
+      "впрыск масла",
+      "premix",
+      "мототехника"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-22-two-stroke-feed.md"
   }
 ]

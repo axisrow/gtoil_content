@@ -1,17 +1,25 @@
 ---
-title: "Royal Enfield и HPCL запустили замкнутый цикл утилизации отработки: пилот собрал 26 тысяч литров"
+title: 'Royal Enfield и HPCL запустили замкнутый цикл утилизации отработки: пилот
+  собрал 26 тысяч литров'
 date: 2026-12-22
 rubric: news
 categories:
-  - Новости
-tags: [отработанное масло, регенерация, OEM, Индия, циркулярная экономика]
-summary: "Индийский мотопроизводитель Royal Enfield и нефтяная HPCL подписали соглашение о замкнутом цикле утилизации отработанного масла: сбор через сервисную сеть, переработка, повторное сырьё. Пилот уже собрал более 26 тысяч литров."
+- Новости
+tags:
+- отработанное масло
+- регенерация
+- OEM
+- Индия
+- циркулярная экономика
+summary: 'Индийский мотопроизводитель Royal Enfield и нефтяная HPCL подписали соглашение
+  о замкнутом цикле утилизации отработанного масла: сбор через сервисную сеть, переработка,
+  повторное сырьё. Пилот уже собрал более 26 тысяч литров.'
 sources:
-  - https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFQ3V1dQX0lmUTFidlVmMjFhanhoTGNJM1ZURkV3cTRrcjlKVnh0cGJNdG12Sm5rMk9NSmMyVm4zWE1SejZ6by1leEJwS0NyekJ3Z1ZwU21xNWwteUUzU0I3bVRaZ19LdVd0cnZ1OVUtT21VcGFMRGl0SGF1cUp6Z1Q1Uzdqdzk2ZDl0TmV2SFlYTkp2alZ2T01IWmxoY213WVQ0RUs0SHB4U0RzbFdhaFBNLXRSZ0xMTkNQcXprT3hFb2FvLUlUeFI0MGpqNEQ4TjIwVTVzZE4tazMxcW0zYzN3RdIB6AFBVV95cUxQQ2VENnhtdjBNOTFLTGw5aW9WVDc0eGZrUWpQd19VLUZfbU9FV2otUzhPMHc1WEtyLWhjUk1ZeGVTb1hGRHVILS1mR0tTaVljanNuQW15cEVfU1VjcGdEQ1F3NU05MklQcmVmTURHNE9HcDdrX29OZU1PQW9CQTFHRXpSQmFxRG5veWlIdHZnak05X05wQkZNekUzck95RGRzazZ1dzFBQ0lZTURJWW1tci1tSUcyWjY2Q1pqT1dSaFZ1U1hDNEN4Z0FlYTBLdzl4X0d3RVdJem0tdTE3TWhtNmh4SFhnRXlp
-  - https://news.google.com/rss/articles/CBMioAFBVV95cUxQa19laFczQmcyY0RxMkJ5RTEzRVRUMjBZYVpMampNTDlieDNobmtGRk1YaGJjTFhhb0gyRGwyR3VZbmF4U2lZblE1MnVLcFpLNzZWWVdubGZnRnZMcHVmTzBydnEya00xNjUxWTNNWHpjSGZrR0RfUWdlMzJmWnNDNEFkanF1akd5VFppOXh2VGdTU2p5WGNmMzlvckR4YlVq
-status: draft
+- https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFQ3V1dQX0lmUTFidlVmMjFhanhoTGNJM1ZURkV3cTRrcjlKVnh0cGJNdG12Sm5rMk9NSmMyVm4zWE1SejZ6by1leEJwS0NyekJ3Z1ZwU21xNWwteUUzU0I3bVRaZ19LdVd0cnZ1OVUtT21VcGFMRGl0SGF1cUp6Z1Q1Uzdqdzk2ZDl0TmV2SFlYTkp2alZ2T01IWmxoY213WVQ0RUs0SHB4U0RzbFdhaFBNLXRSZ0xMTkNQcXprT3hFb2FvLUlUeFI0MGpqNEQ4TjIwVTVzZE4tazMxcW0zYzN3RdIB6AFBVV95cUxQQ2VENnhtdjBNOTFLTGw5aW9WVDc0eGZrUWpQd19VLUZfbU9FV2otUzhPMHc1WEtyLWhjUk1ZeGVTb1hGRHVILS1mR0tTaVljanNuQW15cEVfU1VjcGdEQ1F3NU05MklQcmVmTURHNE9HcDdrX29OZU1PQW9CQTFHRXpSQmFxRG5veWlIdHZnak05X05wQkZNekUzck95RGRzazZ1dzFBQ0lZTURJWW1tci1tSUcyWjY2Q1pqT1dSaFZ1U1hDNEN4Z0FlYTBLdzl4X0d3RVdJem0tdTE3TWhtNmh4SFhnRXlp
+- https://news.google.com/rss/articles/CBMioAFBVV95cUxQa19laFczQmcyY0RxMkJ5RTEzRVRUMjBZYVpMampNTDlieDNobmtGRk1YaGJjTFhhb0gyRGwyR3VZbmF4U2lZblE1MnVLcFpLNzZWWVdubGZnRnZMcHVmTzBydnEya00xNjUxWTNNWHpjSGZrR0RfUWdlMzJmWnNDNEFkanF1akd5VFppOXh2VGdTU2p5WGNmMzlvckR4YlVq
+status: approved
+slug: re-hpcl-recycling
 ---
-
 Индийский мотопроизводитель Royal Enfield и нефтяная компания HPCL запустили программу замкнутого цикла утилизации отработанного моторного масла — отраслевые публикации описывают её как первую в отрасли инициативу такого рода у мотоциклетного производителя. Пилот уже показал результат: собрано более 26 тысяч литров отработки.
 
 <!-- more -->
