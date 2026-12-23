@@ -4310,48 +4310,6 @@
     "path": "docs/blog/posts/2026-12-22-two-stroke-feed.md"
   },
   {
-    "slug": "mining-lubrication",
-    "title": "Смазки горной техники: пыль, ударные нагрузки и централизованные системы",
-    "date": "2026-12-23",
-    "rubric": "deep",
-    "tags": [
-      "горная техника",
-      "централизованная смазка",
-      "пластичные смазки",
-      "индустриальные масла"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-23/01-mining-lubrication.md"
-  },
-  {
-    "slug": "vvt-oil",
-    "title": "Фазовращатели и масло: почему VVT боится грязной смазки",
-    "date": "2026-12-23",
-    "rubric": "deep",
-    "tags": [
-      "VVT",
-      "фазовращатели",
-      "гидравлика",
-      "моторное масло"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-23/02-vvt-oil.md"
-  },
-  {
-    "slug": "heat-transfer-oils",
-    "title": "Термальные масла: жидкость, которая греет производство",
-    "date": "2026-12-23",
-    "rubric": "deep",
-    "tags": [
-      "термальные масла",
-      "теплоносители",
-      "индустриальные масла",
-      "нагрев"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-23/03-heat-transfer-oils.md"
-  },
-  {
     "slug": "brake-fluid-diy",
     "title": "Замена тормозной жидкости своими руками: порядок и ловушки",
     "date": "2026-12-23",
@@ -4362,8 +4320,8 @@
       "обслуживание",
       "своими руками"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-23/04-brake-fluid-diy.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-23-brake-fluid-diy.md"
   },
   {
     "slug": "dot-mixing-myth",
@@ -4376,7 +4334,49 @@
       "мифы",
       "тормозная система"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-23/05-dot-mixing-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-23-dot-mixing-myth.md"
+  },
+  {
+    "slug": "heat-transfer-oils",
+    "title": "Термальные масла: жидкость, которая греет производство",
+    "date": "2026-12-23",
+    "rubric": "deep",
+    "tags": [
+      "термальные масла",
+      "теплоносители",
+      "индустриальные масла",
+      "нагрев"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-23-heat-transfer-oils.md"
+  },
+  {
+    "slug": "mining-lubrication",
+    "title": "Смазки горной техники: пыль, ударные нагрузки и централизованные системы",
+    "date": "2026-12-23",
+    "rubric": "deep",
+    "tags": [
+      "горная техника",
+      "централизованная смазка",
+      "пластичные смазки",
+      "индустриальные масла"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-23-mining-lubrication.md"
+  },
+  {
+    "slug": "vvt-oil",
+    "title": "Фазовращатели и масло: почему VVT боится грязной смазки",
+    "date": "2026-12-23",
+    "rubric": "deep",
+    "tags": [
+      "VVT",
+      "фазовращатели",
+      "гидравлика",
+      "моторное масло"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-23-vvt-oil.md"
   }
 ]
