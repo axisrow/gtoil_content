@@ -4378,5 +4378,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-23-vvt-oil.md"
+  },
+  {
+    "slug": "conveyor-lubrication",
+    "title": "Смазка конвейеров: где движется всё производство",
+    "date": "2026-12-24",
+    "rubric": "deep",
+    "tags": [
+      "конвейеры",
+      "индустриальные масла",
+      "цепи",
+      "промышленности"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-24/01-conveyor-lubrication.md"
+  },
+  {
+    "slug": "ball-joints-grease",
+    "title": "Шаровые опоры: чем смазывают при замене и почему у них нет маслёнок",
+    "date": "2026-12-24",
+    "rubric": "deep",
+    "tags": [
+      "шаровые опоры",
+      "подвеска",
+      "смазки",
+      "подшипники"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-24/02-ball-joints-grease.md"
+  },
+  {
+    "slug": "way-oils",
+    "title": "Направляющие станков: почему их масла должны быть липкими",
+    "date": "2026-12-24",
+    "rubric": "deep",
+    "tags": [
+      "станки",
+      "направляющие",
+      "индустриальные масла",
+      "СОЖ"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-24/03-way-oils.md"
+  },
+  {
+    "slug": "atf-level-check",
+    "title": "Уровень масла в АКПП: почему проверять нужно на горячую",
+    "date": "2026-12-24",
+    "rubric": "expert",
+    "tags": [
+      "АКПП",
+      "ATF",
+      "уровень масла",
+      "диагностика"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-24/04-atf-level-check.md"
+  },
+  {
+    "slug": "atf-kick-additive-myth",
+    "title": "Присадка от пинков в АКПП: работает ли химия против механики",
+    "date": "2026-12-24",
+    "rubric": "myth",
+    "tags": [
+      "АКПП",
+      "присадки",
+      "ATF",
+      "мифы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-24/05-atf-kick-additive-myth.md"
   }
 ]
