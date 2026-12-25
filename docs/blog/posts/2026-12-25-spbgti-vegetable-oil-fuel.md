@@ -1,14 +1,23 @@
 ---
-title: "СПбГТИ испытает установку для топлив из отработанных растительных масел"
+title: СПбГТИ испытает установку для топлив из отработанных растительных масел
 date: 2026-12-25
 rubric: news
-categories: [Новости]
-tags: [биотопливо, растительные масла, СПбГТИ, гидрирование]
-summary: "В Петербурге готовят установку, которая превращает отработанные растительные масла в компоненты моторного и авиационного топлива. Первые испытания стадий — в первом полугодии 2027 года."
-sources: ["https://www1.ru/news/2026/12/23/ustanovku-dlia-proizvodstva-motornogo-i-aviacionnogo-topliva-iz-rastitelnyx-masel-razrabatyvaiut-v-spbgti.html", "https://scientificrussia.ru/articles/aviatoplivo-iz-rastitelnyh-masel-i-othodov-sintezirovali-v-tomskom-politehe"]
-status: draft
+categories:
+- Новости
+tags:
+- биотопливо
+- растительные масла
+- СПбГТИ
+- гидрирование
+summary: В Петербурге готовят установку, которая превращает отработанные растительные
+  масла в компоненты моторного и авиационного топлива. Первые испытания стадий — в
+  первом полугодии 2027 года.
+sources:
+- https://www1.ru/news/2026/12/23/ustanovku-dlia-proizvodstva-motornogo-i-aviacionnogo-topliva-iz-rastitelnyx-masel-razrabatyvaiut-v-spbgti.html
+- https://scientificrussia.ru/articles/aviatoplivo-iz-rastitelnyh-masel-i-othodov-sintezirovali-v-tomskom-politehe
+status: approved
+slug: spbgti-vegetable-oil-fuel
 ---
-
 Санкт-Петербургский государственный технологический институт готовит к испытаниям установку, которая исследует превращение отработанных растительных масел в компоненты моторного и авиационного топлива. Как сообщил и. о. ректора вуза Василий Ретивов, первые испытания отдельных стадий производства начнутся в первом полугодии 2027 года.
 
 <!-- more -->
