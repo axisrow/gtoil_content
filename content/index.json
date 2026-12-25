@@ -4448,5 +4448,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-24-way-oils.md"
+  },
+  {
+    "slug": "spbgti-vegetable-oil-fuel",
+    "title": "СПбГТИ испытает установку для топлив из отработанных растительных масел",
+    "date": "2026-12-25",
+    "rubric": "news",
+    "tags": [
+      "биотопливо",
+      "растительные масла",
+      "СПбГТИ",
+      "гидрирование"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-25/01-spbgti-vegetable-oil-fuel.md"
+  },
+  {
+    "slug": "paper-mill-lubrication",
+    "title": "Целлюлозно-бумажный комбинат: чем смазывают каландры и сушильные цилиндры",
+    "date": "2026-12-25",
+    "rubric": "deep",
+    "tags": [
+      "бумага",
+      "целлюлоза",
+      "индустриальные масла",
+      "подшипники"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-25/02-paper-mill-lubrication.md"
+  },
+  {
+    "slug": "drilling-thread-compounds",
+    "title": "Буровая мазь: зачем резьбовым соединениям нефтянки отдельная смазка",
+    "date": "2026-12-25",
+    "rubric": "deep",
+    "tags": [
+      "нефтянка",
+      "буровые",
+      "противозадирные смазки",
+      "резьбовые соединения"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-25/03-drilling-thread-compounds.md"
+  },
+  {
+    "slug": "ac-system-oil",
+    "title": "Масло в автокондиционере: почему заправка без масла — полдела",
+    "date": "2026-12-25",
+    "rubric": "expert",
+    "tags": [
+      "автокондиционер",
+      "хладагент",
+      "PAG",
+      "обслуживание"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-25/04-ac-system-oil.md"
+  },
+  {
+    "slug": "ac-oil-myth",
+    "title": "Кондиционеру нужен только фреон: почему система живёт на масле",
+    "date": "2026-12-25",
+    "rubric": "myth",
+    "tags": [
+      "автокондиционер",
+      "мифы",
+      "заправка",
+      "компрессор"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-25/05-ac-oil-myth.md"
   }
 ]
