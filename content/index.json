@@ -4520,20 +4520,6 @@
     "path": "docs/blog/posts/2026-12-25-spbgti-vegetable-oil-fuel.md"
   },
   {
-    "slug": "grease-market-2035",
-    "title": "Автоматизация тянет рынок пластичных смазок: прогноз до 2035 года",
-    "date": "2026-12-26",
-    "rubric": "news",
-    "tags": [
-      "рынок",
-      "пластичные смазки",
-      "автоматизация",
-      "прогноз"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-26/01-grease-market-2035.md"
-  },
-  {
     "slug": "grain-elevator-lubrication",
     "title": "Смазки для зерновых элеваторов: пыль, жара и километры норий",
     "date": "2026-12-26",
@@ -4544,8 +4530,22 @@
       "индустриальные смазки",
       "пищевой допуск"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-26/02-grain-elevator-lubrication.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-26-grain-elevator-lubrication.md"
+  },
+  {
+    "slug": "grease-market-2035",
+    "title": "Автоматизация тянет рынок пластичных смазок: прогноз до 2035 года",
+    "date": "2026-12-26",
+    "rubric": "news",
+    "tags": [
+      "рынок",
+      "пластичные смазки",
+      "автоматизация",
+      "прогноз"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-26-grease-market-2035.md"
   },
   {
     "slug": "printing-ink-oils",
@@ -4558,22 +4558,8 @@
       "индустриальные масла",
       "красочные валы"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-26/03-printing-ink-oils.md"
-  },
-  {
-    "slug": "sewing-machine-oil",
-    "title": "Масло для швейной машины: почему не моторное и не вазелиновое",
-    "date": "2026-12-26",
-    "rubric": "expert",
-    "tags": [
-      "швейная машина",
-      "бытовая техника",
-      "смазка",
-      "обслуживание"
-    ],
-    "status": "draft",
-    "path": "drafts/2026-12-26/04-sewing-machine-oil.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-26-printing-ink-oils.md"
   },
   {
     "slug": "sewing-lube-myth",
@@ -4586,7 +4572,21 @@
       "смазка",
       "обслуживание"
     ],
-    "status": "draft",
-    "path": "drafts/2026-12-26/05-sewing-lube-myth.md"
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-26-sewing-lube-myth.md"
+  },
+  {
+    "slug": "sewing-machine-oil",
+    "title": "Масло для швейной машины: почему не моторное и не вазелиновое",
+    "date": "2026-12-26",
+    "rubric": "expert",
+    "tags": [
+      "швейная машина",
+      "бытовая техника",
+      "смазка",
+      "обслуживание"
+    ],
+    "status": "approved",
+    "path": "docs/blog/posts/2026-12-26-sewing-machine-oil.md"
   }
 ]
