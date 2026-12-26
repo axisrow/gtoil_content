@@ -4518,5 +4518,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-25-spbgti-vegetable-oil-fuel.md"
+  },
+  {
+    "slug": "grease-market-2035",
+    "title": "Автоматизация тянет рынок пластичных смазок: прогноз до 2035 года",
+    "date": "2026-12-26",
+    "rubric": "news",
+    "tags": [
+      "рынок",
+      "пластичные смазки",
+      "автоматизация",
+      "прогноз"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-26/01-grease-market-2035.md"
+  },
+  {
+    "slug": "grain-elevator-lubrication",
+    "title": "Смазки для зерновых элеваторов: пыль, жара и километры норий",
+    "date": "2026-12-26",
+    "rubric": "deep",
+    "tags": [
+      "элеватор",
+      "зерно",
+      "индустриальные смазки",
+      "пищевой допуск"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-26/02-grain-elevator-lubrication.md"
+  },
+  {
+    "slug": "printing-ink-oils",
+    "title": "Масла для печатных машин: краска и смазка на одном валу",
+    "date": "2026-12-26",
+    "rubric": "deep",
+    "tags": [
+      "полиграфия",
+      "офсет",
+      "индустриальные масла",
+      "красочные валы"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-26/03-printing-ink-oils.md"
+  },
+  {
+    "slug": "sewing-machine-oil",
+    "title": "Масло для швейной машины: почему не моторное и не вазелиновое",
+    "date": "2026-12-26",
+    "rubric": "expert",
+    "tags": [
+      "швейная машина",
+      "бытовая техника",
+      "смазка",
+      "обслуживание"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-26/04-sewing-machine-oil.md"
+  },
+  {
+    "slug": "sewing-lube-myth",
+    "title": "Чем попало и пореже: почему швейная машина не терпит самодеятельности",
+    "date": "2026-12-26",
+    "rubric": "myth",
+    "tags": [
+      "швейная машина",
+      "мифы",
+      "смазка",
+      "обслуживание"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-26/05-sewing-lube-myth.md"
   }
 ]
