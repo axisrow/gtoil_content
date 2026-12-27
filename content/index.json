@@ -4588,5 +4588,75 @@
     ],
     "status": "approved",
     "path": "docs/blog/posts/2026-12-26-sewing-machine-oil.md"
+  },
+  {
+    "slug": "elevator-lubrication",
+    "title": "Лифты: как устроена смазка самого нагруженного городского механизма",
+    "date": "2026-12-27",
+    "rubric": "deep",
+    "tags": [
+      "лифты",
+      "индустриальные смазки",
+      "направляющие",
+      "подшипники"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-27/01-elevator-lubrication.md"
+  },
+  {
+    "slug": "woodworking-lubrication",
+    "title": "Смазки для деревообработки: смола, пыль и контакт с деревом",
+    "date": "2026-12-27",
+    "rubric": "deep",
+    "tags": [
+      "деревообработка",
+      "пилорамы",
+      "индустриальные смазки",
+      "цепные масла"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-27/02-woodworking-lubrication.md"
+  },
+  {
+    "slug": "quenching-oils",
+    "title": "Закалочные масла: когда маслу нужно превратить железо в инструмент",
+    "date": "2026-12-27",
+    "rubric": "deep",
+    "tags": [
+      "термообработка",
+      "закалочные масла",
+      "металлургия",
+      "индустриальные масла"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-27/03-quenching-oils.md"
+  },
+  {
+    "slug": "oil-purchase-channels",
+    "title": "Маркетплейс, магазин или завод: где покупать масло и чем рискуешь",
+    "date": "2026-12-27",
+    "rubric": "expert",
+    "tags": [
+      "покупка масла",
+      "маркетплейсы",
+      "контрафакт",
+      "каналы продаж"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-27/04-oil-purchase-channels.md"
+  },
+  {
+    "slug": "marketplace-myth",
+    "title": "На маркетплейсах одни подделки: почему это не приговор площадкам",
+    "date": "2026-12-27",
+    "rubric": "myth",
+    "tags": [
+      "маркетплейсы",
+      "контрафакт",
+      "мифы",
+      "покупка масла"
+    ],
+    "status": "draft",
+    "path": "drafts/2026-12-27/05-marketplace-myth.md"
   }
 ]
